@@ -1,0 +1,160 @@
+:root {
+        --bg-color: #f4f4f4;
+        --text-color: #222;
+        --card-color: #fff;
+        --button-color: #007bff;
+        --button-hover: #0056b3;
+      }
+
+      body.dark {
+        --bg-color: #181818;
+        --text-color: #f1f1f1;
+        --card-color: #242424;
+        --button-color: #4e9eff;
+        --button-hover: #1c7ed6;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: "Poppins", sans-serif;
+      }
+
+      body {
+        background: var(--bg-color);
+        color: var(--text-color);
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+      }
+
+      .container {
+        background: var(--card-color);
+        width: 100%;
+        max-width: 500px;
+        border-radius: 12px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        padding: 25px;
+        transition: background 0.3s, color 0.3s;
+      }
+
+      h2 {
+        text-align: center;
+        margin-bottom: 20px;
+      }
+
+      .input-area {
+        display: flex;
+        gap: 10px;
+        margin-bottom: 20px;
+      }
+
+      .input-area input {
+        flex: 1;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        outline: none;
+      }
+
+      .input-area button {
+        background: var(--button-color);
+        border: none;
+        color: #fff;
+        padding: 10px 15px;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      .input-area button:hover {
+        background: var(--button-hover);
+      }
+
+      ul {
+        list-style: none;
+      }
+
+      li {
+        background: var(--bg-color);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px;
+        margin-bottom: 10px;
+        border-radius: 6px;
+        transition: 0.3s;
+      }
+
+      li input[type="text"] {
+        flex: 1;
+        border: none;
+        background: transparent;
+        color: var(--text-color);
+        font-size: 16px;
+        outline: none;
+      }
+
+      .buttons {
+        display: flex;
+        gap: 5px;
+      }
+
+      .buttons button {
+        border: none;
+        padding: 6px 8px;
+        border-radius: 5px;
+        cursor: pointer;
+        color: #fff;
+        font-size: 13px;
+        transition: 0.3s;
+      }
+
+      .edit {
+        background: #ffc107;
+      }
+      .save {
+        background: #28a745;
+      }
+      .delete {
+        background: #dc3545;
+      }
+
+      .edit:hover {
+        background: #e0a800;
+      }
+      .save:hover {
+        background: #218838;
+      }
+      .delete:hover {
+        background: #c82333;
+      }
+
+      .theme-toggle {
+        display: block;
+        margin: 0 auto 15px;
+        background: var(--button-color);
+        color: #fff;
+        border: none;
+        padding: 8px 15px;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      .theme-toggle:hover {
+        background: var(--button-hover);
+      }
+
+      @media (max-width: 480px) {
+        .input-area {
+          flex-direction: column;
+        }
+
+        .input-area button {
+          width: 100%;
+        }
+      }
